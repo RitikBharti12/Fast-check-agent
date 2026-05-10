@@ -5,7 +5,7 @@ A simple Streamlit app for the assessment workflow:
 1. Upload a PDF.
 2. Extract factual claims: statistics, dates, financial figures, technical figures, and percentages.
 3. Verify each extracted claim using live web data.
-4. Show `VERIFIED`, `INACCURATE`, or `FALSE`.
+4. Show `VERIFIED`, `INACCURATE`, `FALSE`, or `UNKNOWN`.
 5. Show corrected real facts for inaccurate or false claims.
 6. Show source links.
 7. Download a PDF report.
@@ -62,6 +62,6 @@ utils/json_utils.py
 utils/text.py
 ```
 
-The app is optimized for trap PDFs with fake, outdated, or manipulated statistics. It scans the first 8 pages by default, verifies the top 10 strongest claims, uses Tavily live search, and keeps source links in the results and report.
+The app is optimized for trap PDFs with fake, outdated, or manipulated statistics. It rejects citations, bibliography entries, author/year references, and vague academic text before web search. It scans the first 8 pages by default, verifies the top 10 strongest measurable claims, uses Tavily live search, and keeps source links in the results and report.
 
 # Fast-check-agent

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+.streamlit/secrets.toml
+reports/*.sqlite3
+reports/*.db
+reports/*.pdf
+reports/*.csv
+reports/*.json
+.DS_Store
